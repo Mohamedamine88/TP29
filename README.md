@@ -1,0 +1,2 @@
+# TP29
+RabbitMQ (Management) avec Docker + Exchange/Queue/Binding + Publish/Consume
